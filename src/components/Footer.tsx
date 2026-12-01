@@ -1,4 +1,4 @@
-import { FDROID_URL, OPENAPK_URL, REPO_URL } from "../content/site";
+import { FDROID_URL, REPO_URL } from "../content/site";
 
 const YEAR = new Date().getFullYear();
 
@@ -18,9 +18,6 @@ export default function Footer() {
             </a>
             <a href={FDROID_URL} target="_blank" rel="noopener noreferrer">
               F-Droid
-            </a>
-            <a href={OPENAPK_URL} target="_blank" rel="noopener noreferrer">
-              OpenApk
             </a>
             <a href="/licenses/NOTICES.txt">Licenses</a>
           </nav>

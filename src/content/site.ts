@@ -2,8 +2,6 @@ export const SITE_URL = "https://todosian.ismailtiryaki.dev";
 export const REPO_URL = "https://github.com/isotjs/todosian-app";
 export const RELEASES_URL = "https://github.com/isotjs/todosian-app/releases/latest";
 export const FDROID_URL = "https://f-droid.org/packages/com.isotjs.todosian";
-export const OPENAPK_URL =
-  "https://www.openapk.net/todosian-obsidian-markdown-todos/com.isotjs.todosian/";
 
 export type Feature = {
   icon: string;

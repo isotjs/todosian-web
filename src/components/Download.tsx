@@ -1,4 +1,4 @@
-import { FDROID_URL, OPENAPK_URL, RELEASES_URL } from "../content/site";
+import { FDROID_URL, RELEASES_URL } from "../content/site";
 import Icon from "./Icon";
 
 export default function Download() {
@@ -23,10 +23,6 @@ export default function Download() {
             <a className="btn btn-outlined" href={RELEASES_URL} target="_blank" rel="noopener noreferrer">
               <Icon name="code" />
               GitHub Releases
-            </a>
-            <a className="btn btn-outlined" href={OPENAPK_URL} target="_blank" rel="noopener noreferrer">
-              <Icon name="open_in_new" />
-              OpenApk
             </a>
           </div>
         </div>
