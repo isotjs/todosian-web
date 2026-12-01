@@ -1,14 +1,11 @@
 import { MARKDOWN_PLAIN, MARKDOWN_TASKS, STEPS } from "../content/site";
-import Icon from "./Icon";
+import { STEP_SHAPES } from "../content/shapes";
+import ShapeMarker from "./ShapeMarker";
 
 export default function HowItWorks() {
   return (
     <section className="section how" id="how-it-works" aria-labelledby="how-title">
       <div className="container">
-        <span className="section-label">
-          <Icon name="bolt" />
-          How it works
-        </span>
         <h2 className="section-heading" id="how-title">
           Three steps to <span>your todo lists</span>
         </h2>
@@ -20,7 +17,11 @@ export default function HowItWorks() {
         <div className="how__steps">
           {STEPS.map((step, index) => (
             <article className="step" key={step.title}>
-              <span className="step__number">{String(index + 1).padStart(2, "0")}</span>
+              <ShapeMarker shape={STEP_SHAPES[index % STEP_SHAPES.length]}>
+                <span className="step__number">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+              </ShapeMarker>
               <h3>{step.title}</h3>
               <p>{step.description}</p>
             </article>
@@ -28,14 +29,16 @@ export default function HowItWorks() {
         </div>
 
         <div className="markdown-demo">
-          <div className="code-block">
-            <div className="code-block__title">Standard checkboxes</div>
-            <pre>{MARKDOWN_PLAIN}</pre>
-          </div>
-          <div className="code-block">
-            <div className="code-block__title">Obsidian Tasks plugin metadata</div>
-            <pre>{MARKDOWN_TASKS}</pre>
-          </div>
+          <figure className="code-block">
+            <figcaption className="code-block__title">Standard checkboxes</figcaption>
+            <pre><code>{MARKDOWN_PLAIN}</code></pre>
+          </figure>
+          <figure className="code-block">
+            <figcaption className="code-block__title">
+              Obsidian Tasks plugin metadata
+            </figcaption>
+            <pre><code>{MARKDOWN_TASKS}</code></pre>
+          </figure>
         </div>
       </div>
     </section>

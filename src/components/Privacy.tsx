@@ -1,4 +1,6 @@
+import { PRIVACY_SHAPES } from "../content/shapes";
 import Icon from "./Icon";
+import ShapeMarker from "./ShapeMarker";
 
 const POINTS = [
   {
@@ -22,10 +24,6 @@ export default function Privacy() {
   return (
     <section className="section privacy" id="privacy" aria-labelledby="privacy-title">
       <div className="container">
-        <span className="section-label">
-          <Icon name="lock" />
-          Privacy
-        </span>
         <h2 className="section-heading" id="privacy-title">
           Offline-first, <span>privacy by design</span>
         </h2>
@@ -35,11 +33,11 @@ export default function Privacy() {
         </p>
 
         <div className="privacy__grid">
-          {POINTS.map((point) => (
+          {POINTS.map((point, index) => (
             <article className="privacy-card" key={point.title}>
-              <span className="privacy-card__icon">
+              <ShapeMarker shape={PRIVACY_SHAPES[index % PRIVACY_SHAPES.length]}>
                 <Icon name={point.icon} />
-              </span>
+              </ShapeMarker>
               <h3>{point.title}</h3>
               <p>{point.description}</p>
             </article>

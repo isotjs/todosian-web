@@ -1,14 +1,9 @@
 import { SCREENSHOTS } from "../content/site";
-import Icon from "./Icon";
 
 export default function Screenshots() {
   return (
     <section className="section screenshots" id="screenshots" aria-labelledby="screenshots-title">
       <div className="container">
-        <span className="section-label">
-          <Icon name="screenshot" />
-          Screenshots
-        </span>
         <h2 className="section-heading" id="screenshots-title">
           A closer <span>look</span>
         </h2>

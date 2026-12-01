@@ -5,10 +5,6 @@ export default function Features() {
   return (
     <section className="section features" id="features" aria-labelledby="features-title">
       <div className="container">
-        <span className="section-label">
-          <Icon name="tune" />
-          Features
-        </span>
         <h2 className="section-heading" id="features-title">
           Built for your <span>Markdown</span> workflow
         </h2>
