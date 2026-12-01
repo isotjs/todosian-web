@@ -1,0 +1,25 @@
+// Generated from the Material Symbols Rounded variable font (Apache 2.0).
+// Maps icon names to their private-use codepoints.
+export const ICON_CODEPOINTS: Record<string, number> = {
+  download: 0xe171,
+  today: 0xe8df,
+  code: 0xe86f,
+  menu: 0xe5d2,
+  close: 0xe14c,
+  tune: 0xe429,
+  bolt: 0xea0b,
+  screenshot: 0xf056,
+  lock: 0xe88d,
+  no_accounts: 0xf03e,
+  block: 0xe033,
+  cloud_off: 0xe2c1,
+  open_in_new: 0xe895,
+  folder_open: 0xe2c8,
+  description: 0xe873,
+  check_box: 0xe834,
+  event_repeat: 0xeb7b,
+  notifications_active: 0xe7f7,
+  widgets: 0xe1bd,
+  palette: 0xe3b7,
+  sort: 0xe164,
+};
