@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
 import { FDROID_URL, REPO_URL } from "../content/site";
+import stats from "../content/stats.json";
 import Icon from "./Icon";
 
 const compactNumber = new Intl.NumberFormat("en", {
@@ -7,50 +7,9 @@ const compactNumber = new Intl.NumberFormat("en", {
   maximumFractionDigits: 1,
 });
 
-type Stats = {
-  stars: string;
-  version: string;
-};
-
 export default function Hero() {
-  const [stats, setStats] = useState<Stats>({ stars: "—", version: "Latest" });
-
-  useEffect(() => {
-    let cancelled = false;
-
-    async function load() {
-      const [repoResult, releaseResult] = await Promise.allSettled([
-        fetch("https://api.github.com/repos/isotjs/todosian-app").then(
-          (response) => {
-            if (!response.ok) throw new Error(`GitHub returned ${response.status}`);
-            return response.json() as Promise<{ stargazers_count?: number }>;
-          },
-        ),
-        fetch("https://api.github.com/repos/isotjs/todosian-app/releases/latest").then(
-          (response) => {
-            if (!response.ok) throw new Error(`GitHub returned ${response.status}`);
-            return response.json() as Promise<{ tag_name?: string }>;
-          },
-        ),
-      ]);
-
-      if (cancelled) return;
-
-      const next: Stats = { stars: "—", version: "Latest" };
-      if (repoResult.status === "fulfilled" && repoResult.value.stargazers_count != null) {
-        next.stars = compactNumber.format(repoResult.value.stargazers_count);
-      }
-      if (releaseResult.status === "fulfilled" && releaseResult.value.tag_name) {
-        next.version = releaseResult.value.tag_name;
-      }
-      setStats(next);
-    }
-
-    load();
-    return () => {
-      cancelled = true;
-    };
-  }, []);
+  const stars = stats.stars == null ? "—" : compactNumber.format(stats.stars);
+  const version = stats.version ?? "Latest";
 
   return (
     <section className="hero" aria-labelledby="hero-title">
@@ -81,11 +40,11 @@ export default function Hero() {
             </div>
             <div>
               <dt>Stars</dt>
-              <dd>{stats.stars}</dd>
+              <dd>{stars}</dd>
             </div>
             <div>
               <dt>Latest</dt>
-              <dd>{stats.version}</dd>
+              <dd>{version}</dd>
             </div>
           </dl>
         </div>

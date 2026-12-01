@@ -77,6 +77,8 @@ To add an icon, add its name and codepoint to `src/content/icons.ts` and regener
 
 The site builds to a static bundle, so it deploys to any static host. Vercel detects the Vite project automatically: it runs `npm run build` and serves `dist/`. Set the custom domain to `todosian.ismailtiryaki.dev` in the Vercel project settings.
 
+The star count and latest release shown in the hero come from `src/content/stats.json`. On CI builds, the `prebuild` script refreshes that file from the GitHub API, so visitors never call the API and the values update on every deploy. Local builds keep the committed values. Set a `GITHUB_TOKEN` environment variable on the build if you want authenticated API limits.
+
 ## Attribution
 
 The full third-party notices and license texts ship with the site under `/licenses/` (source in `public/licenses/`).
