@@ -82,7 +82,7 @@ The site builds to a static bundle, so it deploys to any static host. Vercel det
 - Google Sans Flex, by Google, under the [SIL Open Font License 1.1](https://openfontlicense.org). The license text is in `public/fonts/OFL.txt`.
 - Material Symbols Rounded, by Google, under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The bundled file is a subset of the icons used on the site.
 - The app icon and screenshots come from the [Todosian](https://github.com/isotjs/todosian-app) Android app, licensed under Apache License 2.0.
-- Design references: the [Metrolist site](https://github.com/MetrolistGroup/metrosite) for the Material 3 Expressive token and typography approach, and the [isotjs portfolio](https://github.com/isotjs/meistmail) for the color-token generation script.
+- Design references: the [Metrolist site](https://github.com/MetrolistGroup/metrosite), licensed under GPL-3.0, for the Material 3 Expressive token and typography approach, and the [isotjs portfolio](https://github.com/isotjs/meistmail) for the color-token generation script.
 
 ## Disclaimer
 
@@ -94,4 +94,4 @@ This website is provided as is, without warranty.
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE).
+The site source is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE). Bundled fonts and app assets keep their own licenses, listed under Attribution.

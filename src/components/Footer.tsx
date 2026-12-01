@@ -26,7 +26,7 @@ export default function Footer() {
         </div>
 
         <div className="site-footer__bottom">
-          <span>© {YEAR} Todosian. Licensed under Apache 2.0.</span>
+          <span>© {YEAR} Todosian. Licensed under GPL-3.0.</span>
           <span>
             Todosian writes to your Markdown files directly; keep a backup. Provided
             as is, without warranty. Not affiliated with or endorsed by Obsidian or
