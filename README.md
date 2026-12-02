@@ -87,7 +87,7 @@ The full third-party notices and license texts ship with the site under `/licens
 - Material Symbols Rounded, by Google, under the Apache License 2.0. The bundled file is a modified subset of the original font, reduced to the icons used on the site. License text: `public/licenses/APACHE-2.0.txt`.
 - The app icon and screenshots come from the [Todosian](https://github.com/isotjs/todosian-app) Android app, licensed under Apache License 2.0. License text: `public/licenses/APACHE-2.0.txt`.
 - React and React DOM, under the MIT License. Notice in `public/licenses/NOTICES.txt`.
-- Design references: the [Metrolist site](https://github.com/MetrolistGroup/metrosite), licensed under GPL-3.0, for the Material 3 Expressive token and typography approach, and the [isotjs portfolio](https://github.com/isotjs/meistmail) for the color-token generation script.
+- Design references: the [Metrolist site](https://github.com/MetrolistGroup/metrosite), licensed under GPL-3.0, for the Material 3 Expressive token and typography approach, and the [isotjs portfolio](https://ismailtiryaki.dev/) for the color-token generation script.
 
 ## Disclaimer
 
